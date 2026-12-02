@@ -8,13 +8,22 @@ I'm **Nelson (HolyDEEW)**. I build AI agents, web platforms and game systems, wi
 **Developer · [SPP — Single Player Project](https://discord.com/invite/single-player-project-291115666097045506)**<br>
 **Creator & developer · [HXARK](https://hxark.com/)**
 
-### Current focus — HXARK
+### HXARK
 
-**[HXARK](https://hxark.com/)** is my AI agent platform for business tasks: research, content with images, documents, reports and scheduled workflows. Agents work in the cloud or through an optional Chrome extension, with activity and results visible in the conversation.
+I built **[HXARK](https://hxark.com/)**, a platform for AI agents that research, work with documents and carry out tasks in the browser. Agents can run in the cloud or in your Chrome session.
 
-The platform is publicly available and combines account integrations, browser automation and scheduled execution in a single workspace.
+[Try HXARK](https://hxark.com/) · [See an agent create and revise an image](https://hxark.com/demonstracoes/)
 
-[Try HXARK](https://hxark.com/) · [See real demonstrations](https://hxark.com/demonstracoes/)
+### WoWHellgarve & SPP
+
+**Founder and main developer at [WoWHellgarve](https://wowhellgarve.com/).** I build and run the WoW emulation platform, from server systems and custom gameplay to databases, launchers and live operations. The [public bug tracker](https://github.com/WoWHellgarve-HolyDeeW/WoWHellgarve-Bugtracker) shows how we reproduce gameplay issues, record evidence and retest fixes in game.
+
+**Developer on [Single Player Project (SPP)](https://discord.com/invite/single-player-project-291115666097045506).** I work on server debugging, crash investigation and build maintenance, including the Shadowlands-based [KyrianCORE](https://github.com/coolzoom/KyrianCORE-OpenSource).
+
+### Selected open-source contributions
+
+- **[AMÁLIA](https://github.com/AMALIA-LLM/amalia-lm-eval)** — Restored checkpoint filtering in language model evaluation reports and added regression tests covering explicit selections and ranges. [Merged PR](https://github.com/AMALIA-LLM/amalia-lm-eval/pull/5)
+- **[REA](https://github.com/morluto/rea)** — Fixed a data-processing loop that could run indefinitely when appending an array to itself, and added a regression test. [Merged PR](https://github.com/morluto/rea/pull/14665)
 
 ### Products
 
@@ -37,17 +46,9 @@ The platform is publicly available and combines account integrations, browser au
 
 | Project | Engineering focus |
 | :--- | :--- |
-| **[HXARK Sniffer](https://github.com/WoWHellgarve-HolyDeeW/HXARK-Sniffer)** | A Windows tool for WoW Retail packet capture, with automatic network-interface detection and PKT output for WowPacketParser. **Beta**, with build-specific compatibility. |
-| **[RoK Stats Hub](https://github.com/WoWHellgarve-HolyDeeW/Rok-stats-titlebot)** | Runtime instrumentation and protocol analysis for Rise of Kingdoms, with data collection pipelines and a FastAPI / Next.js analytics dashboard. |
+| **[HXARK Sniffer](https://github.com/HXARK/WOW-Sniffer-Forever-Retail)** | Windows packet capture for WoW Retail and Forever, with automatic network-interface detection and PKT output for WowPacketParser. |
+| **[RoK Stats Hub](https://github.com/WoWHellgarve-HolyDeeW/Modern-Rok-stats-titlebot-no-loc-needed-packets-SYSTEM)** | Runtime instrumentation and protocol analysis for Rise of Kingdoms, with data collection pipelines and a FastAPI / Next.js analytics dashboard. |
 | **[HolyConnect](https://github.com/WoWHellgarve-HolyDeeW/holyconnect)** | USB networking between Windows and Pi-Star / MMDVM hotspots: Raspberry Pi setup, RNDIS, internet sharing and diagnostics for hardware with failed Wi-Fi. |
-
-### WoWHellgarve & SPP
-
-I founded **[WoWHellgarve](https://wowhellgarve.com/)** and remain its **main developer**. My work spans WoW server emulation, custom gameplay systems, databases, launchers, crash analysis and live server operations.
-
-I'm also a **developer on SPP — Single Player Project**, working on server debugging, crash investigation and build maintenance. My work includes **[KyrianCORE / Shadowlands](https://github.com/coolzoom/KyrianCORE-OpenSource)**.
-
-My background includes Lineage II and WoW emulation, server networking, runtime instrumentation, memory analysis and protocol research.
 
 ### Tools I work with
 
@@ -74,5 +75,3 @@ I led **CritiKlan** in Call of Duty 2 as **N3/_$ON**. The team reached **#1 in P
 ---
 
 [HXARK](https://hxark.com/) · [WoWHellgarve](https://wowhellgarve.com/) · [SPP community](https://discord.com/invite/single-player-project-291115666097045506)
-
-
