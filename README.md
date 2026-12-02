@@ -18,7 +18,9 @@ I built **[HXARK](https://hxark.com/)**, a platform for AI agents that research,
 
 **Founder and main developer at [WoWHellgarve](https://wowhellgarve.com/).** I build and run the WoW emulation platform, from server systems and custom gameplay to databases, launchers and live operations. The [public bug tracker](https://github.com/WoWHellgarve-HolyDeeW/WoWHellgarve-Bugtracker) shows how we reproduce gameplay issues, record evidence and retest fixes in game.
 
-**Developer on [Single Player Project (SPP)](https://discord.com/invite/single-player-project-291115666097045506).** I work on server debugging, crash investigation and build maintenance, including the Shadowlands-based [KyrianCORE](https://github.com/coolzoom/KyrianCORE-OpenSource).
+I developed [KyrianCORE](https://github.com/coolzoom/KyrianCORE-OpenSource), the C++ server core behind WoWHellgarve’s Shadowlands realm. [Watch the Shriekwing encounter in Castle Nathria](https://www.youtube.com/watch?v=QuFmjsar8qY), recorded on the realm by ShadowlandsPrivate.
+
+**Developer on [Single Player Project (SPP)](https://discord.com/invite/single-player-project-291115666097045506).** I debug server behaviour, investigate crashes and maintain builds.
 
 ### Selected open-source contributions
 
@@ -47,7 +49,7 @@ I built **[HXARK](https://hxark.com/)**, a platform for AI agents that research,
 | Project | Engineering focus |
 | :--- | :--- |
 | **[HXARK Sniffer](https://github.com/HXARK/WOW-Sniffer-Forever-Retail)** | Windows packet capture for WoW Retail and Forever, with automatic network-interface detection and PKT output for WowPacketParser. |
-| **[RoK Stats Hub](https://github.com/WoWHellgarve-HolyDeeW/Modern-Rok-stats-titlebot-no-loc-needed-packets-SYSTEM)** | Runtime instrumentation and protocol analysis for Rise of Kingdoms, with data collection pipelines and a FastAPI / Next.js analytics dashboard. |
+| **[RoK Stats Hub](https://github.com/WoWHellgarve-HolyDeeW/rok-stats-titlebot-no-ocr)** | Rise of Kingdoms title bot and stats dashboard. The bot reads chat and finds players’ map coordinates directly from game data, without OCR or manual location sharing. |
 | **[HolyConnect](https://github.com/WoWHellgarve-HolyDeeW/holyconnect)** | USB networking between Windows and Pi-Star / MMDVM hotspots: Raspberry Pi setup, RNDIS, internet sharing and diagnostics for hardware with failed Wi-Fi. |
 
 ### Tools I work with
