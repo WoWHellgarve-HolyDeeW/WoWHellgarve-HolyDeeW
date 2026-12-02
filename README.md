@@ -76,4 +76,4 @@ I led **CritiKlan** in Call of Duty 2 as **N3/_$ON**. The team reached **#1 in P
 
 ---
 
-[HXARK](https://hxark.com/) · [WoWHellgarve](https://wowhellgarve.com/) · [SPP community](https://discord.com/invite/single-player-project-291115666097045506)
+[HXARK](https://hxark.com/) · [WoWHellgarve](https://wowhellgarve.com/) · [SPP community](https://discord.com/invite/single-player-project-291115666097045506) · [My other GitHub account (@holydeew)](https://github.com/holydeew)
