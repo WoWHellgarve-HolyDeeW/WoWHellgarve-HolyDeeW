@@ -2,30 +2,27 @@
   <img src="https://raw.githubusercontent.com/WoWHellgarve-HolyDeeW/WoWHellgarve-HolyDeeW/34326170187299276c9c6c2b1a8dceb295b5c403/assets/profile-header.svg" alt="HolyDEEW — AI, software and game systems." width="100%">
 </p>
 
-I'm **Nelson (HolyDEEW)**. I build AI agents, web platforms and game systems, with a focus on MMORPG emulation and reverse engineering.
+I'm **Nelson (HolyDEEW)**. I build MMORPG servers, reverse engineering tools and AI agents.
 
-**Founder & main developer · [WoWHellgarve](https://wowhellgarve.com/)**<br>
-**Developer · [SPP — Single Player Project](https://discord.com/invite/single-player-project-291115666097045506)**<br>
-**Creator & developer · [HXARK](https://hxark.com/)**
+### WoWHellgarve & Single Player Project
 
-### HXARK
+**[WoWHellgarve](https://wowhellgarve.com/) · Founder & main developer**<br>
+I run the WoW emulation platform and develop its server systems, custom gameplay, databases and launchers. I also built [KyrianCORE](https://github.com/coolzoom/KyrianCORE-OpenSource), the C++ server core behind our Shadowlands realm.
 
-I built **[HXARK](https://hxark.com/)**, a platform for AI agents that research, work with documents and carry out tasks in the browser. Agents can run in the cloud or in your Chrome session.
+[Shriekwing in Castle Nathria](https://www.youtube.com/watch?v=QuFmjsar8qY) (recorded by ShadowlandsPrivate) · [Public bug tracker](https://github.com/WoWHellgarve-HolyDeeW/WoWHellgarve-Bugtracker)
 
-[Try HXARK](https://hxark.com/) · [See an agent create and revise an image](https://hxark.com/demonstracoes/)
+**[Single Player Project (SPP)](https://discord.com/invite/single-player-project-291115666097045506) · Developer**<br>
+I investigate server crashes, debug gameplay behaviour and maintain builds.
 
-### WoWHellgarve & SPP
+### [HXARK](https://hxark.com/)
 
-**Founder and main developer at [WoWHellgarve](https://wowhellgarve.com/).** I build and run the WoW emulation platform, from server systems and custom gameplay to databases, launchers and live operations. The [public bug tracker](https://github.com/WoWHellgarve-HolyDeeW/WoWHellgarve-Bugtracker) shows how we reproduce gameplay issues, record evidence and retest fixes in game.
-
-I developed [KyrianCORE](https://github.com/coolzoom/KyrianCORE-OpenSource), the C++ server core behind WoWHellgarve’s Shadowlands realm. [Watch the Shriekwing encounter in Castle Nathria](https://www.youtube.com/watch?v=QuFmjsar8qY), recorded on the realm by ShadowlandsPrivate.
-
-**Developer on [Single Player Project (SPP)](https://discord.com/invite/single-player-project-291115666097045506).** I debug server behaviour, investigate crashes and maintain builds.
+I built HXARK so AI agents can research, work with documents and complete browser tasks in the cloud or in your own Chrome session. [Watch an agent create and revise an image](https://hxark.com/demonstracoes/).
 
 ### Selected open-source contributions
 
-- **[AMÁLIA](https://github.com/AMALIA-LLM/amalia-lm-eval)** — Restored checkpoint filtering in language model evaluation reports and added regression tests covering explicit selections and ranges. [Merged PR](https://github.com/AMALIA-LLM/amalia-lm-eval/pull/5)
-- **[REA](https://github.com/morluto/rea)** — Fixed a data-processing loop that could run indefinitely when appending an array to itself, and added a regression test. [Merged PR](https://github.com/morluto/rea/pull/14665)
+- **[REA](https://github.com/morluto/rea)** — Added tests that [compare Android vbmeta results across the CLI and MCP](https://github.com/morluto/rea/pull/19224) and fixed [missing command titles in VS Code extensions](https://github.com/morluto/rea/pull/19220) when translation files contain comments or trailing commas. [All my merged PRs in REA](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3AWoWHellgarve-HolyDeeW)
+- **[PyPA · pipx](https://github.com/pypa/pipx)** — Fixed [parallel update checks in `pipx upgrade-all`](https://github.com/pypa/pipx/pull/2635) so each environment respects `--skip-maintenance` and the cooldown for updating the shared pip installation.
+- **[AMÁLIA](https://github.com/AMALIA-LLM/amalia-lm-eval)** — Restored [checkpoint filtering](https://github.com/AMALIA-LLM/amalia-lm-eval/pull/5) for language model evaluations and fixed [duplicate output paths](https://github.com/AMALIA-LLM/amalia-lm-eval/pull/4) in result tables.
 
 ### Products
 
@@ -50,7 +47,7 @@ I developed [KyrianCORE](https://github.com/coolzoom/KyrianCORE-OpenSource), the
 | :--- | :--- |
 | **[HXARK Sniffer](https://github.com/HXARK/WOW-Sniffer-Forever-Retail)** | Windows packet capture for WoW Retail and Forever, with automatic network-interface detection and PKT output for WowPacketParser. |
 | **[RoK Stats Hub](https://github.com/WoWHellgarve-HolyDeeW/rok-stats-titlebot-no-ocr)** | Rise of Kingdoms title bot and stats dashboard. The bot reads chat and finds players’ map coordinates directly from game data, without OCR or manual location sharing. |
-| **[HolyConnect](https://github.com/WoWHellgarve-HolyDeeW/holyconnect)** | USB networking between Windows and Pi-Star / MMDVM hotspots: Raspberry Pi setup, RNDIS, internet sharing and diagnostics for hardware with failed Wi-Fi. |
+| **[HolyConnect](https://github.com/WoWHellgarve-HolyDeeW/holyconnect)** | Connects Pi-Star and MMDVM hotspots to the internet over USB through a Windows PC when Wi-Fi fails. Includes Raspberry Pi setup and network diagnostics. [Latest release](https://github.com/WoWHellgarve-HolyDeeW/holyconnect/releases/latest) |
 
 ### Tools I work with
 
